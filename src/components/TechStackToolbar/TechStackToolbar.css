@@ -1,0 +1,24 @@
+.names {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0 auto 8px;
+}
+
+.tabs {
+  padding: 16px;
+  background-color: #fafafa;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.tabs.dark {
+  padding: 16px;
+  background-color: #1f1f1f;
+  border-bottom: 1px solid #303030;
+}

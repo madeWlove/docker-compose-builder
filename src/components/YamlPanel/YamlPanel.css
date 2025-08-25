@@ -1,0 +1,23 @@
+.compose-area {
+  font-size: 13px;
+  padding: 16px;
+  border-radius: 6px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+  font-family: monospace;
+  color: #24292f;
+  background-color: #f6f8fa;
+  border: 1px solid #d8dee4;
+}
+
+.compose-area.dark {
+  color: #ffffff;
+  background-color: #262626;
+  border: 1px solid #404040;
+}
+
+.services-count {
+  margin-top: 16px;
+  text-align: center;
+}
