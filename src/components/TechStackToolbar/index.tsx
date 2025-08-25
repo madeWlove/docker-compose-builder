@@ -94,7 +94,11 @@ const DraggableTechItem: React.FC<TechStackItemProps> = ({ item }) => {
         className='names'
         style={{ backgroundColor: ICONS[item.name.toLowerCase()] ? 'transparent' : item.color }}
       >
-        {ICONS[item.name.toLowerCase()] ? <img width={32} src={ICONS[item.name.toLowerCase()]} /> : item.name.substring(0, 2).toUpperCase()}
+        {
+          ICONS[item.name.toLowerCase()]
+            ? <img width={32} alt={item.name} src={ICONS[item.name.toLowerCase()]} />
+            : item.name.substring(0, 2).toUpperCase()
+        }
       </div>
       <Text strong style={{ fontSize: 12, display: 'block' }}>
         {item.name}
@@ -130,7 +134,7 @@ export const TechStackToolbar: React.FC<TechStackToolbarProps> = ({ items }) => 
   };
 
   return (
-    <div className={classNames('tabs', { 'dark': theme === 'dark' })}>
+    <nav className={classNames('tabs', { 'dark': theme === 'dark' })}>
       <Tabs
         type="card"
         size="small"
@@ -148,6 +152,6 @@ export const TechStackToolbar: React.FC<TechStackToolbarProps> = ({ items }) => 
           ),
         }))}
       />
-    </div>
+    </nav>
   );
 };
